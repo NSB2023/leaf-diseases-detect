@@ -67,8 +67,7 @@ class AppConfig:
 
     # Analysis Configuration
     # Supported image formats
-    supported_formats: tuple = ('.jpg', '.jpeg', '.png', '.bmp', '.tiff')
-
+    supported_formats: tuple = ('.jpg', '.jpeg', '.png', '.bmp', '.tiff', '.webp')
     @classmethod
     def from_env(cls) -> 'AppConfig':
         """
